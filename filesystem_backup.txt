@@ -1,0 +1,29 @@
+~Name^...
+~Content^I will give TA a chocolate :D
+~Name^DEATHNOTE
+~Content^
+~Name^TAs Note
+~Content^Sir Shams is goated!!
+~Name^TAs Note
+~Content^Sir Shams is goated!!...
+and sir Shehreyar too :)
+~Name^The GOAT
+~Content^Ronaldo is good
+~Name^The GOAT
+~Content^But...MESSI IS THE GOAT!!
+~Name^The GOAT 2.0
+~Content^MESSI MESSI MESSIIIII!!!!!!(GOAT) ^o^
+~Name^config.ini
+~Content^setting1=true
+~Name^config.ini
+~Content^setting1=true
+setting2=false
+~Name^data.log
+~Content^Log entry 1
+~Name^data.log
+~Content^Log entry 1
+Log entry 2
+~Name^project_readme.txt
+~Content^This is version 1 of readme
+~Name^project_readme.txt
+~Content^This is version 2 with more details
